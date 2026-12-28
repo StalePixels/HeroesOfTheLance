@@ -6,11 +6,21 @@ A mod of the U.S. Gold Spectrum game Heroes of the Lance for the ZX Spectrum Nex
 
 Eight heroes go down into the ruins of Xak Tsaroth for the Disks of Mishakal. One of them is on the screen at a time, and the first four can use their magic. The dragon Khisanth has the Disks.
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Heroes of the Lance Enhancer](https://spun.nextbestnetwork.com/catalogue/iaon3r). On a Next with SPUN:
+
+```
+.spun get iaon3r
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/iaon3r/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/heroes_of_the_lance](https://www.stalepixels.com/dev/spooge/heroes_of_the_lance/).
+
 ## The original
 
 The program plays the original disk image, `Heroes Of The Lance.dsk`. The first run downloads it through the Next's WiFi and saves it beside the NEX. Later runs need no network. You can also put the file there yourself. The program checks its size and its CRC32 at each start, and never writes over a file that is on the card.
 
-Copy `HeroesOfTheLance.nex` to a folder on the SD card and open it in the NextZXOS Browser.
+Open `HeroesOfTheLance.nex` in the NextZXOS Browser.
 
 ## Before the game
 
