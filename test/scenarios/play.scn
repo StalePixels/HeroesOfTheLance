@@ -1,0 +1,11 @@
+# The intro, then the steps of HOTL_PLAN.
+no-network
+put $HOTL_NEX /hotl/HeroesOfTheLance.nex
+put $HOTL_DSK /hotl/HOTL.DSK
+autostart CD "/hotl"
+autostart MOVE "HOTL.DSK" TO "Heroes Of The Lance.dsk"
+autostart .nexload HeroesOfTheLance.nex
+seconds 46
+timeout 50
+mame -nothrottle
+snap 26 30 34 38 42 45

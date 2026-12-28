@@ -1,0 +1,12 @@
+# The same, with a saved game on the card.
+no-network
+put $HOTL_NEX /hotl/HeroesOfTheLance.nex
+put $HOTL_DSK /hotl/HOTL.DSK
+put $HOTL_SAVE /hotl/HeroesOfTheLance.sav
+autostart CD "/hotl"
+autostart MOVE "HOTL.DSK" TO "Heroes Of The Lance.dsk"
+autostart .nexload HeroesOfTheLance.nex
+seconds 74
+timeout 56
+mame -nothrottle
+snap 33 36 39 42 44 60 73

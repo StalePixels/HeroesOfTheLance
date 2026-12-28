@@ -1,0 +1,6 @@
+load.c
+compose.c
+intro.c
+save.c
+@../../lib/gitinit2gameshit/src/file/sp_nex_data_seek.lst
+@../../lib/gitinit2gameshit/src/file/sp_nex_data_read.lst

@@ -1,0 +1,12 @@
+# The start-up to the loading screen, from the card.
+no-network
+put $HOTL_NEX /hotl/HeroesOfTheLance.nex
+put $HOTL_DSK /hotl/HOTL.DSK
+autostart CD "/hotl"
+autostart MOVE "HOTL.DSK" TO "Heroes Of The Lance.dsk"
+autostart .nexload HeroesOfTheLance.nex
+seconds 20
+timeout 55
+mame -nothrottle
+layer2 19 load
+snap 19

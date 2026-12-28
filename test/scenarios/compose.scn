@@ -1,0 +1,10 @@
+# Everything from the card, to the title.
+no-network
+put $HOTL_NEX /hotl/HeroesOfTheLance.nex
+put $HOTL_DSK /hotl/HOTL.DSK
+autostart CD "/hotl"
+autostart MOVE "HOTL.DSK" TO "Heroes Of The Lance.dsk"
+autostart .nexload HeroesOfTheLance.nex
+seconds 40
+timeout 50
+mame -nothrottle

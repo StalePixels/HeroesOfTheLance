@@ -1,0 +1,9 @@
+# The first start with no original on the card: it comes from the server.
+live cdn.nextbestnetwork.com
+put $HOTL_NEX /hotl/HeroesOfTheLance.nex
+autostart CD "/hotl"
+autostart .nexload HeroesOfTheLance.nex
+seconds 100
+timeout 240
+snap 14 20 60 99
+layer2 99 load
